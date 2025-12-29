@@ -1,0 +1,8 @@
+
+{
+  "name": "Global Bank Info Assistant",
+  "description": "A professional banking information portal featuring an AI-powered assistant for clients and staff with multi-language support and voice integration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
